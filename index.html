@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="简账：本地、安静、好用的 iPhone 记账本。支持截图识别、分类统计和月度预算。">
+  <meta name="theme-color" content="#123a2e">
+  <meta name="color-scheme" content="light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="简账">
+  <meta name="format-detection" content="telephone=no">
+  <title>简账 · 把每一笔记清楚</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="view" id="view" tabindex="-1"></main>
+    <button class="fab" id="fab" type="button" aria-label="记一笔"></button>
+    <nav class="bottom-nav" id="bottom-nav" aria-label="主导航"></nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+  <div id="onboarding-root"></div>
+
+  <noscript>
+    <div class="noscript">简账需要开启 JavaScript 才能记账。请在 Safari 设置中允许 JavaScript。</div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

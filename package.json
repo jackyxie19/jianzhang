@@ -1,0 +1,17 @@
+{
+  "name": "jianzhang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "简账：本地、安静、好用的 iPhone 记账本（PWA）",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "bookkeeping",
+    "pwa",
+    "iphone"
+  ],
+  "license": "MIT"
+}
